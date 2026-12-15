@@ -1,18 +1,37 @@
-👋 Hello, I'm En Yu!
+# Jessica (En Yu) Yap
 
-🔬 I'm an aspiring Chemical Informatics/Data Scientist with a strong background in chemistry and a passion for leveraging data-driven approaches to solve complex scientific problems.
+I am a Chemistry graduate from The University of Hong Kong and an incoming MSc in Management and CEMS Master in International Management student at the National University of Singapore.
 
-🧪 My expertise lies in applying computational techniques, machine learning, and data analysis to extract valuable insights from chemical and molecular data.
+My interests lie in quantitative finance, derivatives pricing and computational modelling. My academic background in statistical mechanics, thermodynamics and differential equations has shaped my interest in modelling uncertainty in financial markets.
 
-💻 Currently, I'm actively working on projects that involve cheminformatics tool development, molecular property prediction, and exploring structure-activity relationships using computational models.
+## Research Interests
 
-📊 I'm experienced in handling large chemical databases, applying statistical analysis techniques, and utilizing programming languages like Python and R for data manipulation and visualization.
+- Derivatives pricing and dynamic hedging
+- Stochastic processes and Monte Carlo simulation
+- Volatility modelling and model risk
+- Transaction costs and trading strategy evaluation
 
-🌱 I'm constantly learning and exploring emerging technologies, libraries, and algorithms in cheminformatics and data science to enhance my skills and stay at the forefront of this dynamic field.
+## Independent Research
 
-📚 I'm also passionate about sharing knowledge and insights through technical articles and blog posts related to cheminformatics and data science. 
+### When Does More Frequent Delta Hedging Become Too Expensive?
 
-🌐 Let's connect and collaborate on projects that bridge the gap between chemistry and data science. 
+**Status:** Research design
 
-📬 I'm always open to learning from experienced professionals, discussing ideas, and contributing to exciting projects in the field of Chemical Informatics/Data Science. Let's connect and make meaningful contributions together!
+I plan to investigate how delta-hedging frequency affects hedging accuracy, transaction costs and net trading performance across different volatility environments.
 
+The proposed methodology combines Black–Scholes pricing, geometric Brownian motion and Monte Carlo simulation to evaluate the commercial trade-off between risk reduction and execution costs.
+
+## Technical Background
+
+- **Programming:** Python, Excel VBA
+- **Mathematics:** Differential equations, probability, statistical mechanics
+- **Applications:** Research automation, data analysis and financial modelling
+
+## Education
+
+- **National University of Singapore** — MSc in Management & CEMS Master in International Management (Incoming, 2027–2028)
+- **The University of Hong Kong** — BSc Chemistry, Minor in European Studies (2025)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/jessica-en-yu-yap/)
